@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cauã Santos | Portfólio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="burger.css">
+    <script src="https://kit.fontawesome.com/a1637d659a.js" crossorigin="anonymous"></script>
+
+</head>
+
+<body>
+
+    <header class="home">
+        <div class="logo">&lt; Cauã Santos &gt;</div>
+
+        <button class="hamburger" id="btn-burger" onclick="this.classList.toggle('active'); document.getElementById('menu-links').classList.toggle('active');" aria-label="Abrir menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="nav-menu" id="menu-links">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About me</a></li>
+                <li><a href="#">Skills</a></li>
+                <li><a href="#">Certifications</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <img class="profile-avatar" src="img/e4fd5f94-a5a1-409a-af43-62cff448e6d5.png" alt="Avatar de Cauã Santos" onclick="abrirFoto(this)" style="cursor: pointer;">
+                <div class="hero-content">
+                    <h1>Olá, eu sou <span>Cauã Santos</span></h1>
+                    <p>
+                        Estudante de Análise e Desenvolvimento de Sistemas na UniCesumar e estou dando os meus primeiros
+                        passos no mundo da tecnologia. Procuro me conectar com profissionais da área e encontrar
+                        oportunidades para iniciar minha carreira. Meu foco é o aprendizado constante e o
+                        desenvolvimento das habilidades necessárias para ser um profissional eficiente no mercado de
+                        sistemas.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="https://www.linkedin.com/in/cauasantosfaguete/" target="_blank" class="btn btn-primary">LinkedIn</a>
+                        <a href="https://github.com/caua-developerr" target="_blank" class="btn btn-secondary">GitHub</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="certifications-section">
+            <div class="certifications-container">
+                <div class="section-header">
+                    <p class="subtitle">MINHA JORNADA DE APRENDIZADO</p>
+                    <h1>Certificações & Cursos</h1>
+                </div>
+
+                <div class="certs-grid">
+                    <div class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Análise e Desenvolvimento de Sistemas</h3>
+                            <p class="cert-issuer">UniCesumar • Em andamento</p>
+                            <p class="cert-desc">Graduação focada em engenharia de software, modelagem de sistemas, bancos de dados e desenvolvimento de aplicações orientadas a objetos, conclusão prevista para maio de 2028.</p>
+                        </div>
+                    </div>
+                    <a href="pdf/certificadoDesenvolvimentoFrontEnd.pdf.pdf" target="_blank" rel="noopener noreferrer" class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Desenvolvimeto Front-End</h3>
+                            <p class="cert-issuer">Senai • Concluído</p>
+                            <p class="cert-desc">Formação com carga horária de 111 horas, abrangendo desde a lógica de programação e arquitetura computacional até o desenvolvimento de interfaces modernas e integradas a APIs assíncronas utilizando HTML5 Semântico, CSS3 (Flexbox/Responsividade) e JavaScript básico.</p>
+                        </div>
+                    </a>
+                    <a href="pdf/certificadoPacoteOffice.pdf.pdf" target="_blank" rel="noopener noreferrer" class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-book"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Pacote Officie</h3>
+                            <p class="cert-issuer">Senai • Concluído</p>
+                            <p class="cert-desc">Formação com carga horária de 96 horas, focada em produtividade e inteligência operacional nas ferramentas Word, Excel e PowerPoint. Capacitação voltada para a estruturação e análise de dados por meio de planilhas lógicas e estatísticas, além do design estratégico de apresentações executivas focadas em comunicação de alto impacto.</p>
+                        </div>
+                    </a>
+                    <a href="pdf/certificadoRedesDeComputadores.pdf.pdf" target="_blank" rel="noopener noreferrer" class="cert-card">
+                        <div class="cert-icon">
+                            <i class="fa-solid fa-tower-broadcast"></i>
+                        </div>
+                        <div class="cert-info">
+                            <h3>Redes de computadores</h3>
+                            <p class="cert-issuer">Senai • Concluído</p>
+                            <p class="cert-desc">Formação com carga horária de 48 horas, focado na montagem, cabeamento e configuração de redes locais e de longa distância. Capacitação em arquiteturas LAN, MAN e WAN, conectorização de cabos por normas técnicas, além da configuração de protocolos, serviços e segurança de redes cabeadas e sem fio.</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact-section">
+            <div class="card-container">
+                <div class="card-text">
+                    <p class="subtitle">OBRIGADO PELA VISITA!</p>
+                    <h1>Vamos construir algo juntos?</h1>
+                    <p class="description">Aberto para projetos internacionais, programas de estágio e desenvolvedor júnior.
+                    </p>
+                </div>
+
+                <div class="contacts-box">
+                    <div class="contacts-header">
+                        <h2>CONTATOS</h2>
+                        <div class="header-icons">
+                            <a class="icon-btn"><i class="fa-solid fa-copy" style="color: rgb(255, 255, 255);"></i></a>
+                            <a class="icon-btn" href="http://wa.me/5511918284760" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" style="color: rgb(255, 255, 255);"></i></a>
+                        </div>
+                    </div>
+
+                    <hr class="divider">
+
+                    <div class="contact-item">
+                        <span class="item-icon"><i class="fa-solid fa-phone-flip" style="color: rgb(255, 255, 255);"></i></span>
+                        <div>
+                            <p class="item-title">TELEFONE / WHATSAPP</p>
+                            <p class="item-value">+55 11 9 1828-4760</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="item-icon"><i class="fa-solid fa-envelope" style="color: rgb(255, 255, 255);"></i></span>
+                        <div>
+                            <p class="item-title">E-MAIL</p>
+                            <p class="item-value">cauafaguete@gmail.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <a class="item-icon" href="https://www.google.com/maps/place/Itapevi,+SP/@-23.5463071,-46.9492327,13z/data=!4m15!1m8!3m7!1s0x94cf0605de97e6bd:0x5312706bb5ec989f!2sItapevi,+SP!3b1!8m2!3d-23.5507572!4d-46.9388116!16zL20vMDQxM2Ju!3m5!1s0x94cf0605de97e6bd:0x5312706bb5ec989f!8m2!3d-23.5507572!4d-46.9388116!16zL20vMDQxM2Ju?entry=ttu&g_ep=EgoyMDI2MDUyMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" style="color: rgb(255, 255, 255);"></i></a>
+                        <div>
+                            <p class="item-title">LOCALIZAÇÃO</p>
+                            <a class="item-value" href="https://www.google.com/maps/place/Itapevi,+SP/@-23.5463071,-46.9492327,13z/data=!4m15!1m8!3m7!1s0x94cf0605de97e6bd:0x5312706bb5ec989f!2sItapevi,+SP!3b1!8m2!3d-23.5507572!4d-46.9388116!16zL20vMDQxM2Ju!3m5!1s0x94cf0605de97e6bd:0x5312706bb5ec989f!8m2!3d-23.5507572!4d-46.9388116!16zL20vMDQxM2Ju?entry=ttu&g_ep=EgoyMDI2MDUyMC4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">Itapevi - SP, Brasil</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="avatar-modal" class="modal" onclick="fecharFoto()">
+        <span class="modal-fechar">&times;</span>
+        <img class="modal-conteudo" id="foto-tela-cheia" alt="Foto em tamanho cheio">
+    </div>
+
+</body>
+</html>
